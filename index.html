@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas Drawing Studio | FWAD Ex 07</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div class="header-title">
+        <h1>Canvas Drawing Studio</h1>
+        <p>HTML5 Canvas &amp; JavaScript</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="clearBtn" class="action-btn btn-danger">Clear Canvas</button>
+        <button type="button" id="downloadBtn" class="action-btn btn-primary">Download PNG</button>
+      </div>
+    </header>
+
+    <div class="toolbar" role="toolbar" aria-label="Drawing Controls">
+      <div class="tool-group">
+        <span class="group-label">Tools:</span>
+        <button type="button" class="tool-btn active" data-tool="freehand">Freehand</button>
+        <button type="button" class="tool-btn" data-tool="line">Line</button>
+        <button type="button" class="tool-btn" data-tool="rectangle">Rectangle</button>
+        <button type="button" class="tool-btn" data-tool="circle">Circle</button>
+        <button type="button" class="tool-btn" data-tool="eraser">Eraser</button>
+      </div>
+
+      <div class="tool-group">
+        <label for="colorPicker" class="group-label">Colour:</label>
+        <input type="color" id="colorPicker" value="#1e3a8a" />
+      </div>
+
+      <div class="tool-group">
+        <label for="lineWidth" class="group-label">Width: <span id="widthValue">4</span>px</label>
+        <input type="range" id="lineWidth" min="1" max="24" value="4" />
+      </div>
+    </div>
+
+    <main class="canvas-wrapper">
+      <canvas id="drawingCanvas"></canvas>
+    </main>
+
+    <footer class="app-footer">
+      <p>Designed and Developed by <span>Chamunda S</span></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
